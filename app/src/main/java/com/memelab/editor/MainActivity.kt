@@ -2793,7 +2793,7 @@ class MainActivity : ComponentActivity() {
         val slider = ObjectRemoverBrushSlider(this, 34, onValueChanged = { value, fromUser ->
             brushValue.text = value.toString()
             overlay.setBrushSizeDp(value.toFloat())
-            if (fromUser) performHapticFeedback(HapticFeedbackConstants.TEXT_HANDLE_MOVE)
+            if (fromUser) bottomBar.performHapticFeedback(HapticFeedbackConstants.TEXT_HANDLE_MOVE)
         }, onFinished = { overlay.hideBrushPreview() })
         bottomBar.addView(slider, LinearLayout.LayoutParams(-1, dp(34)).apply { topMargin = dp(2) })
 
