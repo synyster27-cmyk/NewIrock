@@ -5,6 +5,7 @@ import android.graphics.Color as AndroidColor
 import android.graphics.Typeface
 import android.view.ViewGroup
 import android.widget.FrameLayout
+import com.memelab.editor.ui.StudioSwatch
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
