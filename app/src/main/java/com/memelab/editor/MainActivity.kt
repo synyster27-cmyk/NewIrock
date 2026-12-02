@@ -9,6 +9,7 @@ import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
 import android.graphics.drawable.ColorDrawable
 import android.os.Build
+import android.widget.ScrollView
 import android.os.Bundle
 import android.text.Editable
 import android.text.SpannableStringBuilder
