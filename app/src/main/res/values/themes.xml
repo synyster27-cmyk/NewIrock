@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MemeLab" parent="android:Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/studio_canvas</item>
+        <item name="android:navigationBarColor">@color/studio_panel</item>
+        <item name="android:windowBackground">@color/studio_canvas</item>
+        <item name="android:colorAccent">@color/studio_active</item>
+        <item name="android:colorControlActivated">@color/studio_active</item>
+        <item name="android:colorControlNormal">@color/studio_muted</item>
+        <item name="android:colorControlHighlight">#24FFFFFF</item>
+        <item name="android:colorButtonNormal">@color/studio_chip</item>
+        <item name="android:textColorPrimary">@color/studio_active</item>
+        <item name="android:textColorSecondary">@color/studio_muted</item>
+        <item name="android:textColorHint">#71717A</item>
+        <item name="android:textColorHighlight">#40FFFFFF</item>
+        <item name="android:buttonStyle">@style/StudioButton</item>
+        <item name="android:seekBarStyle">@style/StudioSeekBar</item>
+    </style>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Studio palette -->
+    <color name="studio_canvas">#0B0B0D</color>
+    <color name="studio_background">#0E0E10</color>
+    <color name="studio_panel">#16161A</color>
+    <color name="studio_surface">#1A1A1E</color>
+    <color name="studio_chip">#222228</color>
+    <color name="studio_surface_raised">#222228</color>
+    <color name="studio_border">#27272D</color>
+    <color name="studio_track">#34343B</color>
+    <color name="studio_active">#FFFFFF</color>
+    <color name="studio_muted">#9CA3AF</color>
+    <color name="studio_muted_label">#A1A1AA</color>
+    <color name="studio_on_light">#18181B</color>
+
+    <!-- Curated studio swatches -->
+    <color name="studio_swatch_white">#FFFFFF</color>
+    <color name="studio_swatch_ink">#18181B</color>
+    <color name="studio_swatch_rose">#F43F5E</color>
+    <color name="studio_swatch_orange">#FB923C</color>
+    <color name="studio_swatch_amber">#FBBF24</color>
+    <color name="studio_swatch_emerald">#10B981</color>
+    <color name="studio_swatch_sky">#38BDF8</color>
+    <color name="studio_swatch_indigo">#818CF8</color>
+    <color name="studio_swatch_pink">#F472B6</color>
+</resources>
